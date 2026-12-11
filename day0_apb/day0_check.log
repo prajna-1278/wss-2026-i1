@@ -1,0 +1,59 @@
+╭─────── Crucible Status ───────╮
+│ Workspace  apb                │
+│ Bound env  amba_apb  ✓ active │
+│ Tools      11                 │
+│ Lock       ✓ present          │
+╰───────────────────────────────╯
+  /home/prajna_22/Crucible/workspace/apb-rtl-to-gds-sky130
+-rw-r--r-- 1 prajna_22 prajna_22 2.1M Dec 11 11:23 10_gds/APB_Protocol.gds
+
+11_physical_verification/results/:
+total 47M
+-rw-r--r-- 1 prajna_22 prajna_22  46M Dec 11 11:24 APB_Protocol.ext
+-rw-r--r-- 1 prajna_22 prajna_22 367K Dec 11 11:24 APB_Protocol.layout.nopwr.spice
+-rw-r--r-- 1 prajna_22 prajna_22 527K Dec 11 11:24 APB_Protocol.layout.spice
+-rw-r--r-- 1 prajna_22 prajna_22  535 Dec 11 11:23 L1M1_PR_MR.ext
+-rw-r--r-- 1 prajna_22 prajna_22  533 Dec 11 11:23 M1M2_PR.ext
+-rw-r--r-- 1 prajna_22 prajna_22  533 Dec 11 11:23 M1M2_PR_MR.ext
+-rw-r--r-- 1 prajna_22 prajna_22  534 Dec 11 11:23 M2M3_PR.ext
+-rw-r--r-- 1 prajna_22 prajna_22  534 Dec 11 11:23 M3M4_PR.ext
+-rw-r--r-- 1 prajna_22 prajna_22  525 Dec 11 11:23 magic_drc_extract.commands
+-rw-r--r-- 1 prajna_22 prajna_22 6.6K Dec 11 11:24 magic_drc_extract.log
+-rw-r--r-- 1 prajna_22 prajna_22  32K Dec 11 11:24 netgen_lvs.log
+-rw-r--r-- 1 prajna_22 prajna_22  275 Dec 11 11:23 netgen_probe.log
+-rw-r--r-- 1 prajna_22 prajna_22    0 Dec 11 11:23 openroad_route_drc.rpt
+-rw-r--r-- 1 prajna_22 prajna_22 109K Dec 11 11:24 physical_verification_status.txt
+-rw-r--r-- 1 prajna_22 prajna_22 381K Dec 11 11:24 route_output.nodecap.v
+-rw-r--r-- 1 prajna_22 prajna_22 3.7K Dec 11 11:23 sky130_fd_sc_hd__a21oi_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 6.3K Dec 11 11:23 sky130_fd_sc_hd__a222oi_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.6K Dec 11 11:23 sky130_fd_sc_hd__a22oi_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.6K Dec 11 11:23 sky130_fd_sc_hd__a31oi_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.2K Dec 11 11:23 sky130_fd_sc_hd__and2_0.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.0K Dec 11 11:23 sky130_fd_sc_hd__and3_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.3K Dec 11 11:23 sky130_fd_sc_hd__clkbuf_4.ext
+-rw-r--r-- 1 prajna_22 prajna_22 2.2K Dec 11 11:23 sky130_fd_sc_hd__clkinv_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 1.4K Dec 11 11:23 sky130_fd_sc_hd__decap_4.ext
+-rw-r--r-- 1 prajna_22 prajna_22 8.9K Dec 11 11:23 sky130_fd_sc_hd__dfxtp_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22  14K Dec 11 11:23 sky130_fd_sc_hd__edfxtp_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 2.2K Dec 11 11:23 sky130_fd_sc_hd__inv_2.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.3K Dec 11 11:23 sky130_fd_sc_hd__lpflow_inputiso1p_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.3K Dec 11 11:23 sky130_fd_sc_hd__lpflow_isobufsrc_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 5.5K Dec 11 11:23 sky130_fd_sc_hd__mux2_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22  12K Dec 11 11:23 sky130_fd_sc_hd__mux4_2.ext
+-rw-r--r-- 1 prajna_22 prajna_22 2.7K Dec 11 11:23 sky130_fd_sc_hd__nand2_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.4K Dec 11 11:23 sky130_fd_sc_hd__nand2b_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.3K Dec 11 11:23 sky130_fd_sc_hd__nand3b_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.2K Dec 11 11:23 sky130_fd_sc_hd__nand4_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 5.7K Dec 11 11:23 sky130_fd_sc_hd__nand4bb_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 2.6K Dec 11 11:23 sky130_fd_sc_hd__nor2_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.4K Dec 11 11:23 sky130_fd_sc_hd__nor3_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.2K Dec 11 11:23 sky130_fd_sc_hd__nor3b_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 3.6K Dec 11 11:23 sky130_fd_sc_hd__o21ai_0.ext
+-rw-r--r-- 1 prajna_22 prajna_22 4.5K Dec 11 11:23 sky130_fd_sc_hd__o22ai_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 5.7K Dec 11 11:23 sky130_fd_sc_hd__o311ai_0.ext
+-rw-r--r-- 1 prajna_22 prajna_22 5.2K Dec 11 11:23 sky130_fd_sc_hd__or4_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22  600 Dec 11 11:23 sky130_fd_sc_hd__tapvpwrvgnd_1.ext
+-rw-r--r-- 1 prajna_22 prajna_22 1.3K Dec 11 11:23 via2_3_1600_480_1_5_320_320.ext
+-rw-r--r-- 1 prajna_22 prajna_22 1.1K Dec 11 11:23 via3_4_1600_480_1_4_400_400.ext
+-rw-r--r-- 1 prajna_22 prajna_22 1.1K Dec 11 11:23 via4_5_1600_480_1_4_400_400.ext
+-rw-r--r-- 1 prajna_22 prajna_22  540 Dec 11 11:23 via5_6_1600_1600_1_1_1600_1600.ext

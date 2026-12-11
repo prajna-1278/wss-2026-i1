@@ -1,0 +1,50 @@
+/home/prajna_22/Crucible/tools/make/4.4.1/make/bin/make -C 00_lint
+make[1]: Entering directory '/home/prajna_22/Crucible/workspace/apb-rtl-to-gds-sky130/00_lint'
+cd "/home/prajna_22/Crucible/workspace/apb-rtl-to-gds-sky130" && igny run verilator --lint-only -Wall -Wno-fatal -I01_rtl 01_rtl/apb_protocol.v
+%Warning-DECLFILENAME: 01_rtl/master.v:15:10: Filename 'master' does not match MODULE name: 'master_bridge'
+   15 |   module master_bridge(
+      |          ^~~~~~~~~~~~~
+                       01_rtl/apb_protocol.v:12:1: ... note: In file included from 'apb_protocol.v'
+                       ... For warning description see https://verilator.org/warn/DECLFILENAME?v=5.052
+                       ... Use "/* verilator lint_off DECLFILENAME */" and lint_on around source to disable this message.
+%Warning-DECLFILENAME: 01_rtl/apb_protocol.v:21:8: Filename 'apb_protocol' does not match MODULE name: 'APB_Protocol'
+   21 | module APB_Protocol(
+      |        ^~~~~~~~~~~~
+%Warning-WIDTHTRUNC: 01_rtl/slave2.v:29:27: Bit extraction of array[63:0] requires 6 bit index, not 8 bits.
+                                          : ... note: In instance 'APB_Protocol.dut2'
+   29 |     assign PRDATA2 =  mem2[PADDR];
+      |                           ^
+                     01_rtl/apb_protocol.v:14:1: ... note: In file included from 'apb_protocol.v'
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.052
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: 01_rtl/slave2.v:51:20: Bit extraction of array[63:0] requires 6 bit index, not 8 bits.
+                                          : ... note: In instance 'APB_Protocol.dut2'
+   51 |                mem2[PADDR] <= PWDATA;
+      |                    ^
+                     01_rtl/apb_protocol.v:14:1: ... note: In file included from 'apb_protocol.v'
+%Warning-WIDTHTRUNC: 01_rtl/slave1.v:29:26: Bit extraction of array[63:0] requires 6 bit index, not 8 bits.
+                                          : ... note: In instance 'APB_Protocol.dut1'
+   29 |     assign PRDATA1 =  mem[PADDR];
+      |                          ^
+                     01_rtl/apb_protocol.v:13:1: ... note: In file included from 'apb_protocol.v'
+%Warning-WIDTHTRUNC: 01_rtl/slave1.v:49:19: Bit extraction of array[63:0] requires 6 bit index, not 8 bits.
+                                          : ... note: In instance 'APB_Protocol.dut1'
+   49 |                mem[PADDR] <= PWDATA;
+      |                   ^
+                     01_rtl/apb_protocol.v:13:1: ... note: In file included from 'apb_protocol.v'
+%Warning-UNUSEDSIGNAL: 01_rtl/slave1.v:20:21: Bits of signal are not used: 'PADDR'[7:6]
+                                            : ... note: In instance 'APB_Protocol.dut1'
+   20 |          input [7:0]PADDR,PWDATA,
+      |                     ^~~~~
+                       01_rtl/apb_protocol.v:13:1: ... note: In file included from 'apb_protocol.v'
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.052
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: 01_rtl/slave2.v:20:21: Bits of signal are not used: 'PADDR'[7:6]
+                                            : ... note: In instance 'APB_Protocol.dut2'
+   20 |          input [7:0]PADDR,PWDATA,
+      |                     ^~~~~
+                       01_rtl/apb_protocol.v:14:1: ... note: In file included from 'apb_protocol.v'
+- V e r i l a t i o n   R e p o r t: Verilator 5.052 2026-09-05 rev v5.052
+- Verilator: Built from 0.046 MB sources in 5 modules, into 0.039 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.021 s (elab=0.003, cvt=0.008, bld=0.000); cpu 0.020 s on 1 threads; allocated 13.949 MB
+make[1]: Leaving directory '/home/prajna_22/Crucible/workspace/apb-rtl-to-gds-sky130/00_lint'
